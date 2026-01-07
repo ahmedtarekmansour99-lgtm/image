@@ -1,0 +1,10 @@
+<p>get-image works!</p>
+
+
+<div *ngIf="imageObjUrl" class="image-container">
+  <img [src]="imageObjUrl" alt="Downloaded Image" style="max-width: 50%; height: auto;">
+</div>
+
+<div *ngIf="!imageObjUrl">
+  <p>جاري تحميل الصورة...</p>
+</div>
